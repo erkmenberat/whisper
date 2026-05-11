@@ -1,0 +1,196 @@
+[Transcriber] Lade Whisper-Modell 'base'...
+[Transcriber] Modell geladen.
+[Push-to-Talk] Shortcut: win+alt+r  |  Gedrückt halten zum Sprechen.
+Voice Tool läuft. Strg+C zum Beenden.
+[Transkription] Ja, reden.
+[Transkription] Pip install only Windows.
+[Transkription] Peep in Salon Windows
+[Transkription] Wie kann man Google Maps rennen?
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transcriber] Lade Whisper-Modell 'base'...
+[Transcriber] Modell geladen.
+[Push-to-Talk] Shortcut: f1  |  Gedrückt halten zum Sprechen.
+Voice Tool läuft. Strg+C zum Beenden.
+[Transkription] Hallo.
+[Transkription] Hallo?
+[Transkription] 
+[Transkription] 
+[Transcriber] Lade Whisper-Modell 'base'...
+[Transcriber] Modell geladen.
+[Push-to-Talk] Shortcut: alt+shift  |  Gedrückt halten zum Sprechen.
+Voice Tool läuft. Strg+C zum Beenden.
+[Transkription] Hallo
+[Transkription] Wie kann man in C eine Schleife schreiben?
+[Transcriber] Lade Whisper-Modell 'base'...
+[Transcriber] Modell geladen.
+[Push-to-Talk] Shortcut: alt+shift  |  Gedrückt halten zum Sprechen.
+Voice Tool läuft. Strg+C zum Beenden.
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] Copyright WDR 2020
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] Ich glaube, das ist ein sehr starkes, sehr starkes, sehr starkes, sehr starkes.
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] Das war ...
+[Transkription] Das ist eine elektrische Kommingweile, das ist dann...
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] Das ist ein Monat für Stilts und Jörg Hummheim für die Wienste.
+[Transkription] 
+[Transkription] Hallo.
+[Transkription] 
+[Transkription] 
+[Transcriber] Lade Whisper-Modell 'base'...
+[Transkription] 
+[Transcriber] Modell geladen.
+[Push-to-Talk] Shortcut: altgr + space  |  Gedrückt halten zum Sprechen.
+Traceback (most recent call last):
+  File "C:\Users\erkme\Desktop\Projects\whisper\main.py", line 112, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\erkme\Desktop\Projects\whisper\main.py", line 80, in main
+    keyboard.on_press_key(shortcut.split("+")[-1], on_press)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\erkme\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\keyboard\__init__.py", line 510, in on_press_key
+    return hook_key(key, lambda e: e.event_type == KEY_UP or callback(e), suppress=suppress)
+  File "C:\Users\erkme\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\keyboard\__init__.py", line 493, in hook_key
+    scan_codes = key_to_scan_codes(key)
+  File "C:\Users\erkme\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\keyboard\__init__.py", line 324, in key_to_scan_codes
+    raise ValueError('Key {} is not mapped to any known key.'.format(repr(key)), e)
+ValueError: ("Key ' space' is not mapped to any known key.", ValueError("Key name ' space' is not mapped to any known key."))
+[Transkription] Hallo.
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transcriber] Lade Whisper-Modell 'base'...
+[Transcriber] Modell geladen.
+[Push-to-Talk] Shortcut: altgr + space  |  Gedrückt halten zum Sprechen.
+Traceback (most recent call last):
+  File "C:\Users\erkme\Desktop\Projects\whisper\main.py", line 112, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\erkme\Desktop\Projects\whisper\main.py", line 80, in main
+    keyboard.on_press_key(shortcut.split("+")[-1], on_press)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\erkme\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\keyboard\__init__.py", line 510, in on_press_key
+    return hook_key(key, lambda e: e.event_type == KEY_UP or callback(e), suppress=suppress)
+  File "C:\Users\erkme\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\keyboard\__init__.py", line 493, in hook_key
+    scan_codes = key_to_scan_codes(key)
+  File "C:\Users\erkme\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\keyboard\__init__.py", line 324, in key_to_scan_codes
+    raise ValueError('Key {} is not mapped to any known key.'.format(repr(key)), e)
+ValueError: ("Key ' space' is not mapped to any known key.", ValueError("Key name ' space' is not mapped to any known key."))
+[Transkription] 
+[Transkription] als er auch wieder in den Fällen bewegen, als er auch in den Fällen bewegen.
+[Transkription] Ich kann sehen, dass wir auf der anderen Seite ...
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] und die ganze Zeit.
+[Transkription] die Femme in den Stehen gezogen sind.
+[Transkription] Hallo?
+[Transkription] und dann haben wir die Fähn in den Buchschlott.
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] und dann
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] 
+[Transkription] Ich muss ihn sagen.

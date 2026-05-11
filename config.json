@@ -1,0 +1,8 @@
+{
+  "shortcut": "strg+<",
+  "mode": "push_to_talk",
+  "whisper_model": "base",
+  "language": "de",
+  "sample_rate": 16000,
+  "type_delay_ms": 10
+}
